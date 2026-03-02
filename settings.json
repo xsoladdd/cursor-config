@@ -1,0 +1,145 @@
+{
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "editor.formatOnSave": true,
+  "editor.codeActionsOnSave": {
+    "source.fixAll": "explicit",
+    "source.fixAll.eslint": "explicit",
+  },
+
+  "tailwindCSS.lint.suggestCanonicalClasses": "ignore",
+  "[javascript]": {
+    "editor.tabSize": 2,
+    "editor.defaultFormatter": "vscode.typescript-language-features",
+  },
+  "[javascriptreact]": {
+    "editor.tabSize": 2,
+    "editor.defaultFormatter": "vscode.typescript-language-features",
+  },
+  "[typescriptreact]": {
+    "editor.tabSize": 2,
+    "editor.defaultFormatter": "vscode.typescript-language-features",
+  },
+  "[typescript]": {
+    "editor.tabSize": 2,
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+  },
+  "[js]": {
+    "editor.tabSize": 2,
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+  },
+  "[graphql]": {
+    "editor.tabSize": 2,
+  },
+  "[json]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+  },
+  "[html]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+  },
+  "[jsonc]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+  },
+  "[css]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+  },
+  "editor.minimap.enabled": false,
+  "breadcrumbs.enabled": true,
+  "files.trimTrailingWhitespace": true,
+  "workbench.startupEditor": "none",
+  "liveshare.featureSet": "insiders",
+  "terminal.integrated.fontFamily": "Cascadia Mono",
+  "terminal.integrated.confirmOnExit": "always",
+  "terminal.integrated.confirmOnKill": "always",
+  "terminal.integrated.fontSize": 14,
+  "javascript.updateImportsOnFileMove.enabled": "always",
+  "emmet.includeLanguages": {
+    "javascript": "javascriptreact",
+    "typescript": "typescriptreact",
+  },
+  "typescript.tsdk": "./node_modules/typescript/lib",
+  "typescript.updateImportsOnFileMove.enabled": "always",
+  "css.lint.unknownAtRules": "ignore",
+  "css.validate": true,
+  "scss.validate": true,
+  "tailwindCSS.experimental.classRegex": [
+    "tw`([^`]*)",
+    "tw.*Class = `([^`]*)",
+    "tw.*Class = \"([^`]*)",
+    ["classnames\\(([^)]*)\\)", "'([^']*)'"],
+  ],
+  "emmet.triggerExpansionOnTab": true,
+  "tailwindCSS.emmetCompletions": true,
+  "editor.quickSuggestions": {
+    "strings": true,
+  },
+  "tailwindCSS.includeLanguages": {
+    "html": "html",
+    "typescript": "typescript",
+    "javascript": "javascript",
+    "css": "css",
+  },
+  "liveServer.settings.donotShowInfoMsg": true,
+  "bracket-pair-colorizer-2.depreciation-notice": false,
+  "diffEditor.ignoreTrimWhitespace": false,
+  "git.confirmSync": false,
+  "git.suggestSmartCommit": false,
+  "workbench.editorAssociations": {
+    "*.sql": "default",
+  },
+  "workbench.iconTheme": "material-icon-theme",
+  "todo-tree.general.tags": [
+    "BUG",
+    "HACK",
+    "REMME",
+    "CHORE",
+    "TOASK",
+    "TO_DISCUSS",
+    "TOFIX",
+    "TODO",
+  ],
+  "todo-tree.highlights.foregroundColourScheme": [
+    "#0EA5E9",
+    "#14B8A6",
+    "#8B5CF6",
+    "#EC4899",
+    "#F59E0B",
+    "#10B981",
+    "#6366F1",
+  ],
+  "todo-tree.highlights.customHighlight": {
+    "BUG": {
+      "icon": "bug",
+    },
+    "HACK": {
+      "icon": "tools",
+    },
+    "FIXME": {
+      "icon": "flame",
+    },
+    "TODO": {
+      "icon": "$(close)",
+    },
+  },
+
+  "json.schemaDownload.enable": true,
+  "terminal.integrated.enableMultiLinePasteWarning": "auto",
+  "material-ui-snippets.showNotesOnStartup": false,
+  "prisma.showPrismaDataPlatformNotification": false,
+  "typescript.tsserver.maxTsServerMemory": 6000,
+  "typescript.tsserver.nodePath": "'node'",
+  "[php]": {
+    "editor.defaultFormatter": "DEVSENSE.phptools-vscode",
+  },
+  "editor.fontFamily": " Menlo, Monaco, 'Courier New', monospace",
+  "cursor.cpp.disabledLanguages": ["plaintext", "markdown", "scminput"],
+  "terminal.integrated.env.osx": {},
+  "github.copilot.enable": {
+    "*": false,
+    "plaintext": false,
+    "markdown": false,
+    "scminput": false,
+  },
+  "tailwind-fold.autoFold": false,
+  "console-ninja.featureSet": "Community",
+  "workbench.colorTheme": "One Dark Pro Darker",
+}
